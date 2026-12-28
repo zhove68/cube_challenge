@@ -24,13 +24,6 @@
             font-display: swap;
         }
 
-        button,
-        input,
-        select,
-        textarea {
-            font: inherit;
-        }
-
         :root {
             --bg: #0d1524;
             --panel: #17243a;
@@ -539,6 +532,20 @@
             #board {
                 width: min(68vh, 500px);
             }
+        }
+
+        button,
+        button *,
+        input,
+        select,
+        textarea,
+        .btn,
+        .btn *,
+        .tab,
+        .tab *,
+        .game-btn,
+        .game-btn * {
+            font-family: "Modam", sans-serif !important;
         }
     </style>
 </head>

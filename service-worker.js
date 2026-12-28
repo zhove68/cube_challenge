@@ -1,4 +1,4 @@
-const CACHE_NAME = "challenge-mokaab-v3";
+const CACHE_NAME = "challenge-mokaab-v4";
 const APP_SHELL = [
   "./",
   "./index.html",
